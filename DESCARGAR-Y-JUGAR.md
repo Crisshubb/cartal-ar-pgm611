@@ -10,4 +10,4 @@ Consulta [los requisitos de Android](ANDROID.md) y [las indicaciones de las imá
 
 ## Abrir el proyecto
 
-Clona la rama `feature/camara-sellos` o descarga el código fuente desde la [release v0.4.1](https://github.com/Crisshubb/cartal-ar-pgm611/releases/tag/v0.4.1). En Unity 6000.3.11f1 abre la carpeta `Proyecto`, carga `Assets/Escenas/Cartal.unity` y pulsa Play. La vista del editor permite jugar con el ratón.
+Clona el [repositorio de Cartal](https://github.com/Crisshubb/cartal-ar-pgm611) o descarga el código fuente desde la [release v0.4.1](https://github.com/Crisshubb/cartal-ar-pgm611/releases/tag/v0.4.1). En Unity 6000.3.11f1 abre la carpeta `Proyecto`, carga `Assets/Escenas/Cartal.unity` y pulsa Play. La vista del editor permite jugar con el ratón.

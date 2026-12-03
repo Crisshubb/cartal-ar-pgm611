@@ -27,6 +27,6 @@ Los ajustes buscan reducir consumo y tamaño; no se han medido todavía FPS, tem
 
 ## APK verificado
 
-Firma verificada, ARMv7 y ARM64 presentes, ARCore opcional, versión 0.4.1 (6), mínimo API 25 y destino API 36. Tamaño: 63.776.509 bytes. La versión 0.4.1 pasó 94 comprobaciones en Unity. El escaneo repetido y el anclaje quedan por probar en un Android físico con esta versión.
+Firma verificada, ARMv7 y ARM64 presentes, ARCore opcional, versión 0.4.1 (6), mínimo API 25 y destino API 36. Tamaño: 63.776.509 bytes. La versión 0.4.1 pasó 94 comprobaciones en Unity. En un Android se confirmó el cambio y retorno entre marcadores sin reiniciar, y se conservaron los sellos y récords al actualizar. Consulta [el registro de pruebas](Proyecto/PRUEBAS.md).
 
 Firmado con la clave local de desarrollo para instalación directa, no preparado para publicación en Google Play. Si otra instalación tiene una firma diferente, Android no permitirá actualizarla directamente; conserva tus datos antes de decidir reemplazarla.

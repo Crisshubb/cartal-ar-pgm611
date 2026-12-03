@@ -1,4 +1,13 @@
-# Validación de Cartal 0.2.1
+# Validación de Cartal
+
+## Versión 0.4.1
+
+- Unity 6000.3.11f1 completó 94 comprobaciones. Incluyeron el desbloqueo de Luma, las tres fases del Guardián, la derrota, el reintento y la distribución de la interfaz en tres tamaños de pantalla.
+- El APK se compiló para Android 7.1 o superior (ARMv7 y ARM64). Se verificó que conserva la firma de la versión anterior y que ARCore es opcional.
+- En un Android físico, el equipo confirmó que la cámara reconoce una imagen, permite cambiar a otra y volver a la primera sin reiniciar la aplicación.
+- En el teléfono de prueba se conservaron los sellos y los récords al instalar la actualización.
+
+## Historial de la versión 0.2.1
 
 Editor utilizado: **Unity 6000.3.11f1 (3000ef702840)**.
 
