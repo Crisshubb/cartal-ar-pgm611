@@ -1,6 +1,6 @@
 # Cartal — memoria en realidad aumentada
 
-Proyecto independiente de Snake. Cartal **0.3.0**, en **Unity 6000.3.11f1**.
+Cartal **0.4.1**, en **Unity 6000.3.11f1**.
 
 ## Abrir y jugar
 

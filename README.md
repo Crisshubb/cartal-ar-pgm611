@@ -1,23 +1,33 @@
 # Cartal
 
-## Versión de tres niveles (0.3.0 en desarrollo)
+## La Cámara de los Sellos (0.4.1)
+
+Completa la Cripta, la Biblioteca y el Tesoro en cualquier orden. Nilo, Inés y Bruno custodian sus sellos, y Luma te acompaña con pistas. En la Biblioteca, puedes usar **Vistazo** antes de tocar la primera carta para memorizar el tablero.
+
+Desde el menú puedes revisar tus sellos, cambiar el volumen o reducir el movimiento de la interfaz y los efectos. Durante una partida, **Pausa** suspende el reloj y la selección de cartas hasta que reanudes.
+
+Los tres sellos abren la Cámara de los Sellos. Cada pareja lanza un rayo y reduce la vida del Guardián. El combate reparte cuatro, seis y ocho parejas en sus tres fases. Cuando el Guardián anuncia una sombra, puedes seguir jugando con el resto de las cartas mientras se recuperan las oscurecidas.
+
+En el combate empiezas con tres corazones. Por cada tres errores, el Guardián carga un rayo y te quita uno. Recuperas un corazón al pasar de fase. Si pierdes, puedes reintentar desde la primera fase y conservas tus sellos. Completar la Cripta con tres errores o menos desbloquea el poder de Luma, que revela temporalmente una pareja una vez por intento del jefe.
+
+En **Jugar sin cámara**, entra en la Cámara desde la selección de niveles. Para usar **Cámara final en AR**, elige ese botón en el menú de modos y enfoca cualquiera de las tres imágenes. La victoria y los mejores tiempos se guardan en el dispositivo.
+
+En AR, **Escanear otra imagen** está disponible al ganar un nivel normal y desde Pausa. Apunta a cualquiera de los otros marcadores, o aparta el marcador anterior y vuelve a enfocarlo para usarlo otra vez.
+
+## Los tres niveles originales
 
 La cripta conserva cuatro parejas; la biblioteca añade seis y el tesoro ocho. Los niveles se pueden completar en cualquier orden, con sellos y récords independientes. En Android cada imagen descubre su nivel y Fijar tablero permite seguir jugando sin mantener el marcador visible. Consultar [las tres imágenes y sus instrucciones](Imagenes-AR/LEEME.md).
 
 El modo **Jugar sin cámara** permite elegir los tres niveles en Android sin ARCore. **Explorar con cámara** comprueba la compatibilidad antes de iniciar. Consultar [requisitos y ajustes Android](ANDROID.md).
 
-## Descargas de la versión anterior (0.2.1, un nivel)
+## Descargas publicadas
 
-- [Android: descargar APK 0.2.1](https://github.com/Crisshubb/cartal-ar-pgm611/releases/download/v0.2.1/Cartal-Android-0.2.1.apk) — realidad aumentada en un celular compatible.
-- [Windows: descargar ZIP 0.2.1](https://github.com/Crisshubb/cartal-ar-pgm611/releases/download/v0.2.1/Cartal-Windows-0.2.1.zip) — vista de prueba con mouse, sin AR.
-- [Imagen de referencia](https://github.com/Crisshubb/cartal-ar-pgm611/releases/download/v0.2.1/Cartal-Imagen-AR.png).
-- [Código fuente completo en ZIP](https://github.com/Crisshubb/cartal-ar-pgm611/releases/download/v0.2.1/Cartal-Proyecto-Unity-0.2.1.zip).
+- [Cartal 0.4.1 para Android y láminas AR](https://github.com/Crisshubb/cartal-ar-pgm611/releases/tag/v0.4.1).
+- [Página de descarga del juego](https://alexwuuu1.github.io/cartal-demo/).
+- [Release v0.3.0, con APK y las tres imágenes AR](https://github.com/Crisshubb/cartal-ar-pgm611/releases/tag/v0.3.0).
 
 Lee [DESCARGAR-Y-JUGAR.md](DESCARGAR-Y-JUGAR.md) para instalar, abrir el proyecto y consultar los requisitos.
 Esta rama contiene el proyecto completo y conserva las aportaciones del equipo.
-
-Juego de memoria en realidad aumentada para Android con tres niveles.
-Al completar el tablero se abre la puerta de la cripta y se guarda el mejor tiempo en el celular.
 
 ## Abrir el proyecto
 

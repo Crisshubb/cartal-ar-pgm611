@@ -1,6 +1,6 @@
 # Cartal para Android
 
-El APK incluye los tres niveles y dos formas de jugar:
+El [APK 0.4.1](https://github.com/Crisshubb/cartal-ar-pgm611/releases/download/v0.4.1/Cartal-Android-0.4.1.apk) incluye tres niveles y el combate final de la Cámara de los Sellos. Tiene dos formas de jugar:
 
 - **Jugar sin cámara**: selecciona el nivel y toca las cartas en pantalla. No requiere ARCore ni permiso de cámara.
 - **Explorar con cámara**: comprueba la disponibilidad de ARCore, solicita sus servicios cuando corresponde y permite descubrir los niveles con sus imágenes. Fijar tablero crea un anclaje espacial durante la partida.
@@ -27,6 +27,6 @@ Los ajustes buscan reducir consumo y tamaño; no se han medido todavía FPS, tem
 
 ## APK verificado
 
-Compilación completada el 16 de octubre de 2026. Firma v2 verificada, ARMv7 y ARM64 presentes, ARCore opcional, versión 0.3.0 (4), mínimo API 25 y destino API 36. Tamaño: 46.506.325 bytes. No es una compilación de depuración. El mínimo efectivo de la actividad de Unity es Android 7.1.
+Firma verificada, ARMv7 y ARM64 presentes, ARCore opcional, versión 0.4.1 (6), mínimo API 25 y destino API 36. Tamaño: 63.776.509 bytes. La versión 0.4.1 pasó 94 comprobaciones en Unity. El escaneo repetido y el anclaje quedan por probar en un Android físico con esta versión.
 
 Firmado con la clave local de desarrollo para instalación directa, no preparado para publicación en Google Play. Si otra instalación tiene una firma diferente, Android no permitirá actualizarla directamente; conserva tus datos antes de decidir reemplazarla.
